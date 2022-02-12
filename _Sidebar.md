@@ -1,3 +1,4 @@
 ## MintRare
-- 회의록
+- ### 회의록
   - [2022-01-30 16:00 전체회의](https://github.com/mint-rare/plan/wiki/%5B2022-01-20-16:00%5D-%EC%A0%84%EC%B2%B4%ED%9A%8C%EC%9D%98)
+  - [2022-02-08 19:40 프론트엔드팀 회의](https://github.com/mint-rare/plan/wiki/%5B2022-02-08-19:40%5D-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%ED%8C%80-%ED%9A%8C%EC%9D%98)
